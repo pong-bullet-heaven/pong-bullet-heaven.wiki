@@ -4,13 +4,13 @@
 
 ### Roles:
 
-* Game Designer: @HenrikNeffe @yrtemmys
-* Game Programmer: @DeltaPi314 @HenrikNeffe @marlene-dev @masterflitzer
-* Game Artist: @yrtemmys
-* Docs: @marlene-dev
+* Game Designer: [@HenrikNeffe](https://github.com/HenrikNeffe) [@yrtemmys](https://github.com/yrtemmys)
+* Game Programmer: [@DeltaPi314](https://github.com/DeltaPi314) [@HenrikNeffe](https://github.com/HenrikNeffe) [@marlene-dev](https://github.com/marlene-dev) [@masterflitzer](https://github.com/masterflitzer)
+* Game Artist: [@yrtemmys](https://github.com/yrtemmys)
+* Docs: [@marlene-dev](https://github.com/marlene-dev)
 
 ### Scrum
 
-* Product Owner: @yrtemmys
-* Scrum Master: @marlene-dev
-* Dev Team: @DeltaPi314 @HenrikNeffe @masterflitzer
+* Product Owner: [@yrtemmys](https://github.com/yrtemmys)
+* Scrum Master: [@marlene-dev](https://github.com/marlene-dev)
+* Dev Team: [@DeltaPi314](https://github.com/DeltaPi314) [@HenrikNeffe](https://github.com/HenrikNeffe) [@masterflitzer](https://github.com/masterflitzer)
